@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Icon">
+        <file>resources/窗口图标.png</file>
+        <file>resources/视频处理.png</file>
+        <file>resources/图像处理.png</file>
+        <file>resources/应用列表.png</file>
+        <file>resources/资源下载.png</file>
+        <file>resources/pdf.png</file>
+    </qresource>
+</RCC>
